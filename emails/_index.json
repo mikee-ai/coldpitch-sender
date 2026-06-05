@@ -1,0 +1,23 @@
+{
+  "sequence_name": "welcome-soap-opera-v1",
+  "from_name": "Mike",
+  "from_email": "mike@mikee.ai",
+  "reply_to": "mike@mikee.ai",
+  "list_unsubscribe_mailto": "unsubscribe@mikee.ai",
+  "list_unsubscribe_url_template": "https://directory.mikee.ai/api/unsubscribe?email={email}",
+  "site_url": "https://directory.mikee.ai",
+  "links": {
+    "COURSE_LINK": "https://directory.mikee.ai/course/",
+    "COURSE_LINK_INSTALL": "https://directory.mikee.ai/course/07-agent/02-install/",
+    "AGENT_DOWNLOAD": "https://directory.mikee.ai/access/",
+    "COMMUNITY_LINK": "https://directory.mikee.ai/community/",
+    "BOOK_CALL_LINK": "https://cal.com/mikee-ai/30min"
+  },
+  "emails": [
+    {"order": 1, "file": "01-welcome.md",  "send_day_offset": 0},
+    {"order": 2, "file": "02-drama.md",    "send_day_offset": 2},
+    {"order": 3, "file": "03-epiphany.md", "send_day_offset": 5},
+    {"order": 4, "file": "04-benefits.md", "send_day_offset": 8},
+    {"order": 5, "file": "05-urgency.md",  "send_day_offset": 12}
+  ]
+}
